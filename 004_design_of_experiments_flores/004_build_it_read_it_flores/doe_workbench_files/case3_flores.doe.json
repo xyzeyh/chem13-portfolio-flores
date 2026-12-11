@@ -1,0 +1,584 @@
+{
+ "v": 1,
+ "title": "Glucose yield: 2⁴ factorial",
+ "story": "",
+ "exampleId": null,
+ "designText": "",
+ "spec": {
+  "type": "factorial",
+  "k": 4,
+  "factors": [
+   {
+    "name": "HCl concentration",
+    "units": "M",
+    "low": 0.5,
+    "high": 1.5
+   },
+   {
+    "name": "Temperature",
+    "units": "°C",
+    "low": 80,
+    "high": 100
+   },
+   {
+    "name": "Time",
+    "units": "min",
+    "low": 30,
+    "high": 90
+   },
+   {
+    "name": "Starch loading",
+    "units": "% w/v",
+    "low": 5,
+    "high": 15
+   }
+  ],
+  "replicates": 1,
+  "centerPoints": 4,
+  "alphaType": "rotatable",
+  "alphaCustom": 1.5,
+  "rangeMode": "factorial",
+  "blocks": 1,
+  "cpBlock1": 4,
+  "cpBlock2": 2,
+  "randomize": true,
+  "seed": 0
+ },
+ "runs": [
+  {
+   "std": 1,
+   "run": 19,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    0.5,
+    80,
+    30,
+    5
+   ]
+  },
+  {
+   "std": 2,
+   "run": 8,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    1.5,
+    80,
+    30,
+    5
+   ]
+  },
+  {
+   "std": 3,
+   "run": 7,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    0.5,
+    100,
+    30,
+    5
+   ]
+  },
+  {
+   "std": 4,
+   "run": 1,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    1.5,
+    100,
+    30,
+    5
+   ]
+  },
+  {
+   "std": 5,
+   "run": 15,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    0.5,
+    80,
+    90,
+    5
+   ]
+  },
+  {
+   "std": 6,
+   "run": 12,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    1.5,
+    80,
+    90,
+    5
+   ]
+  },
+  {
+   "std": 7,
+   "run": 2,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    0.5,
+    100,
+    90,
+    5
+   ]
+  },
+  {
+   "std": 8,
+   "run": 6,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    1.5,
+    100,
+    90,
+    5
+   ]
+  },
+  {
+   "std": 9,
+   "run": 14,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    0.5,
+    80,
+    30,
+    15
+   ]
+  },
+  {
+   "std": 10,
+   "run": 18,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    1.5,
+    80,
+    30,
+    15
+   ]
+  },
+  {
+   "std": 11,
+   "run": 11,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    0.5,
+    100,
+    30,
+    15
+   ]
+  },
+  {
+   "std": 12,
+   "run": 4,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    1.5,
+    100,
+    30,
+    15
+   ]
+  },
+  {
+   "std": 13,
+   "run": 20,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    0.5,
+    80,
+    90,
+    15
+   ]
+  },
+  {
+   "std": 14,
+   "run": 3,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    1.5,
+    80,
+    90,
+    15
+   ]
+  },
+  {
+   "std": 15,
+   "run": 10,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    0.5,
+    100,
+    90,
+    15
+   ]
+  },
+  {
+   "std": 16,
+   "run": 16,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    1.5,
+    100,
+    90,
+    15
+   ]
+  },
+  {
+   "std": 17,
+   "run": 17,
+   "block": 1,
+   "type": "Center",
+   "coded": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    1,
+    90,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 18,
+   "run": 13,
+   "block": 1,
+   "type": "Center",
+   "coded": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    1,
+    90,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 19,
+   "run": 5,
+   "block": 1,
+   "type": "Center",
+   "coded": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    1,
+    90,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 20,
+   "run": 9,
+   "block": 1,
+   "type": "Center",
+   "coded": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "actual": [
+    1,
+    90,
+    60,
+    10
+   ]
+  }
+ ],
+ "alpha": null,
+ "coding": [
+  {
+   "mid": 1,
+   "half": 0.5
+  },
+  {
+   "mid": 90,
+   "half": 10
+  },
+  {
+   "mid": 60,
+   "half": 30
+  },
+  {
+   "mid": 10,
+   "half": 5
+  }
+ ],
+ "responses": [
+  {
+   "name": "Glucose yield",
+   "units": "%",
+   "values": [
+    31.9,
+    54.3,
+    57.4,
+    65.9,
+    43.3,
+    66.3,
+    69.7,
+    74,
+    34.2,
+    53.6,
+    59.2,
+    66.3,
+    43.8,
+    65.3,
+    67.5,
+    76,
+    63.7,
+    66.3,
+    64.2,
+    63.6
+   ]
+  }
+ ],
+ "ignore": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "an": [
+  {
+   "transform": {
+    "type": "none",
+    "k": 0,
+    "lambda": 1,
+    "lo": 0,
+    "hi": 100
+   },
+   "keys": [
+    "1000",
+    "0100",
+    "0010",
+    "1100"
+   ],
+   "curvature": true,
+   "hierarchy": true,
+   "alphaOut": 0.1,
+   "errMode": "auto",
+   "auto": true,
+   "sig": null,
+   "log": [],
+   "dataSig": "[[31.9,54.3,57.4,65.9,43.3,66.3,69.7,74,34.2,53.6,59.2,66.3,43.8,65.3,67.5,76,63.7,66.3,64.2,63.6],[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],20,{\"type\":\"none\",\"k\":0,\"lambda\":1,\"lo\":0,\"hi\":100}]"
+  }
+ ],
+ "opt": {
+  "rgoals": [
+   {
+    "type": "none",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "w1": 1,
+    "w2": 1,
+    "imp": 3
+   }
+  ],
+  "fgoals": [
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   }
+  ],
+  "solutions": null,
+  "sel": 0,
+  "ovl": [
+   {
+    "on": false,
+    "lo": null,
+    "hi": null
+   }
+  ],
+  "conf": [
+   {
+    "mean": null,
+    "n": 3
+   }
+  ]
+ },
+ "gr": {
+  "x": 0,
+  "y": 1,
+  "z": 2,
+  "hold": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "view": {
+   "az": -0.65,
+   "el": 0.5
+  },
+  "flags": [],
+  "pointX": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "created": "2026-12-11T02:28:57.299Z"
+}
