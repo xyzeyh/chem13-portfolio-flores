@@ -1,0 +1,5 @@
+AI Disclosure
+
+ChatGPT was used solely to enhance the wording and presentation of my own written discussions. 
+Specifically, it helped refine the phrasing and organize my explanations to better align with the discussion style demonstrated in the worked example and the recommended outline provided in the portfolio instructions. 
+All data, calculations, interpretations, and conclusions were based on my own work and the results obtained from the Design of Experiments software.
