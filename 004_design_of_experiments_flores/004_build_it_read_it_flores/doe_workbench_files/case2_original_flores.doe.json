@@ -1,0 +1,452 @@
+{
+ "v": 1,
+ "title": "Crude yield: 2³ factorial",
+ "story": "",
+ "exampleId": null,
+ "designText": "",
+ "spec": {
+  "type": "factorial",
+  "k": 3,
+  "factors": [
+   {
+    "name": "Temperature",
+    "units": "°C",
+    "low": 50,
+    "high": 80
+   },
+   {
+    "name": "Reaction time",
+    "units": "min",
+    "low": 10,
+    "high": 20
+   },
+   {
+    "name": "Anhydride ratio",
+    "units": "mol/mol",
+    "low": 2,
+    "high": 4
+   }
+  ],
+  "replicates": 2,
+  "centerPoints": 0,
+  "alphaType": "rotatable",
+  "alphaCustom": 1.5,
+  "rangeMode": "factorial",
+  "blocks": 1,
+  "cpBlock1": 4,
+  "cpBlock2": 2,
+  "randomize": true,
+  "seed": 16
+ },
+ "runs": [
+  {
+   "std": 1,
+   "run": 11,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    50,
+    10,
+    2
+   ]
+  },
+  {
+   "std": 2,
+   "run": 8,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    80,
+    10,
+    2
+   ]
+  },
+  {
+   "std": 3,
+   "run": 15,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    50,
+    20,
+    2
+   ]
+  },
+  {
+   "std": 4,
+   "run": 3,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    80,
+    20,
+    2
+   ]
+  },
+  {
+   "std": 5,
+   "run": 12,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    50,
+    10,
+    4
+   ]
+  },
+  {
+   "std": 6,
+   "run": 13,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    80,
+    10,
+    4
+   ]
+  },
+  {
+   "std": 7,
+   "run": 7,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    50,
+    20,
+    4
+   ]
+  },
+  {
+   "std": 8,
+   "run": 4,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    80,
+    20,
+    4
+   ]
+  },
+  {
+   "std": 9,
+   "run": 1,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    50,
+    10,
+    2
+   ]
+  },
+  {
+   "std": 10,
+   "run": 10,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    80,
+    10,
+    2
+   ]
+  },
+  {
+   "std": 11,
+   "run": 16,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    50,
+    20,
+    2
+   ]
+  },
+  {
+   "std": 12,
+   "run": 9,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    80,
+    20,
+    2
+   ]
+  },
+  {
+   "std": 13,
+   "run": 2,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    50,
+    10,
+    4
+   ]
+  },
+  {
+   "std": 14,
+   "run": 5,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    80,
+    10,
+    4
+   ]
+  },
+  {
+   "std": 15,
+   "run": 6,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    50,
+    20,
+    4
+   ]
+  },
+  {
+   "std": 16,
+   "run": 14,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    80,
+    20,
+    4
+   ]
+  }
+ ],
+ "alpha": null,
+ "coding": [
+  {
+   "mid": 65,
+   "half": 15
+  },
+  {
+   "mid": 15,
+   "half": 5
+  },
+  {
+   "mid": 3,
+   "half": 1
+  }
+ ],
+ "responses": [
+  {
+   "name": "Crude yield",
+   "units": "%",
+   "values": [
+    66.8,
+    82.5,
+    77.9,
+    82.7,
+    68.9,
+    85.5,
+    78.8,
+    85.5,
+    76.4,
+    82.6,
+    77.8,
+    84.1,
+    69.4,
+    84.6,
+    79.7,
+    85.8
+   ]
+  }
+ ],
+ "ignore": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "an": [
+  {
+   "transform": {
+    "type": "none",
+    "k": 0,
+    "lambda": 1,
+    "lo": 0,
+    "hi": 100
+   },
+   "keys": [
+    "100",
+    "010",
+    "110"
+   ],
+   "curvature": true,
+   "hierarchy": true,
+   "alphaOut": 0.1,
+   "errMode": "auto",
+   "auto": true,
+   "sig": null,
+   "log": [],
+   "dataSig": "[[66.8,82.5,77.9,82.7,68.9,85.5,78.8,85.5,76.4,82.6,77.8,84.1,69.4,84.6,79.7,85.8],[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],16,{\"type\":\"none\",\"k\":0,\"lambda\":1,\"lo\":0,\"hi\":100}]"
+  }
+ ],
+ "opt": {
+  "rgoals": [
+   {
+    "type": "none",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "w1": 1,
+    "w2": 1,
+    "imp": 3
+   }
+  ],
+  "fgoals": [
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   }
+  ],
+  "solutions": null,
+  "sel": 0,
+  "ovl": [
+   {
+    "on": false,
+    "lo": null,
+    "hi": null
+   }
+  ],
+  "conf": [
+   {
+    "mean": null,
+    "n": 3
+   }
+  ]
+ },
+ "gr": {
+  "x": 0,
+  "y": 1,
+  "z": 2,
+  "hold": [
+   0,
+   0,
+   0
+  ],
+  "view": {
+   "az": -0.65,
+   "el": 0.5
+  },
+  "flags": [],
+  "pointX": [
+   0,
+   0,
+   0
+  ]
+ },
+ "created": "2026-12-11T07:01:42.367Z"
+}
