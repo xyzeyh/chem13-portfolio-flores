@@ -1,0 +1,451 @@
+{
+ "v": 1,
+ "title": "Rate constant k: 2³ factorial",
+ "story": "",
+ "exampleId": null,
+ "designText": "",
+ "spec": {
+  "type": "factorial",
+  "k": 3,
+  "factors": [
+   {
+    "name": "Temperature",
+    "units": "°C",
+    "low": 25,
+    "high": 35
+   },
+   {
+    "name": "Water content",
+    "units": "% v/v",
+    "low": 40,
+    "high": 60
+   },
+   {
+    "name": "NaOH",
+    "units": "mM",
+    "low": 10,
+    "high": 20
+   }
+  ],
+  "replicates": 2,
+  "centerPoints": 0,
+  "alphaType": "rotatable",
+  "alphaCustom": 1.5,
+  "rangeMode": "factorial",
+  "blocks": 1,
+  "cpBlock1": 4,
+  "cpBlock2": 2,
+  "randomize": true,
+  "seed": 0
+ },
+ "runs": [
+  {
+   "std": 1,
+   "run": 15,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    25,
+    40,
+    10
+   ]
+  },
+  {
+   "std": 2,
+   "run": 3,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    35,
+    40,
+    10
+   ]
+  },
+  {
+   "std": 3,
+   "run": 6,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    25,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 4,
+   "run": 11,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    35,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 5,
+   "run": 1,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    25,
+    40,
+    20
+   ]
+  },
+  {
+   "std": 6,
+   "run": 5,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    35,
+    40,
+    20
+   ]
+  },
+  {
+   "std": 7,
+   "run": 10,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    25,
+    60,
+    20
+   ]
+  },
+  {
+   "std": 8,
+   "run": 14,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    35,
+    60,
+    20
+   ]
+  },
+  {
+   "std": 9,
+   "run": 7,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    -1
+   ],
+   "actual": [
+    25,
+    40,
+    10
+   ]
+  },
+  {
+   "std": 10,
+   "run": 9,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    -1
+   ],
+   "actual": [
+    35,
+    40,
+    10
+   ]
+  },
+  {
+   "std": 11,
+   "run": 16,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    -1
+   ],
+   "actual": [
+    25,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 12,
+   "run": 12,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    -1
+   ],
+   "actual": [
+    35,
+    60,
+    10
+   ]
+  },
+  {
+   "std": 13,
+   "run": 13,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1,
+    1
+   ],
+   "actual": [
+    25,
+    40,
+    20
+   ]
+  },
+  {
+   "std": 14,
+   "run": 2,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1,
+    1
+   ],
+   "actual": [
+    35,
+    40,
+    20
+   ]
+  },
+  {
+   "std": 15,
+   "run": 4,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1,
+    1
+   ],
+   "actual": [
+    25,
+    60,
+    20
+   ]
+  },
+  {
+   "std": 16,
+   "run": 8,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1,
+    1
+   ],
+   "actual": [
+    35,
+    60,
+    20
+   ]
+  }
+ ],
+ "alpha": null,
+ "coding": [
+  {
+   "mid": 30,
+   "half": 5
+  },
+  {
+   "mid": 50,
+   "half": 10
+  },
+  {
+   "mid": 15,
+   "half": 5
+  }
+ ],
+ "responses": [
+  {
+   "name": "Rate constant k",
+   "units": "x10^-4 s^-1",
+   "values": [
+    0.256,
+    0.884,
+    2.57,
+    8.89,
+    0.257,
+    0.853,
+    2.75,
+    8.29,
+    0.275,
+    0.793,
+    2.59,
+    8.9,
+    0.265,
+    0.858,
+    2.52,
+    8.97
+   ]
+  }
+ ],
+ "ignore": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "an": [
+  {
+   "transform": {
+    "type": "ln",
+    "k": 0,
+    "lambda": 1,
+    "lo": 0,
+    "hi": 100
+   },
+   "keys": [
+    "100",
+    "010"
+   ],
+   "curvature": true,
+   "hierarchy": true,
+   "alphaOut": 0.1,
+   "errMode": "pe",
+   "auto": true,
+   "sig": null,
+   "log": [],
+   "dataSig": "[[0.256,0.884,2.57,8.89,0.257,0.853,2.75,8.29,0.275,0.793,2.59,8.9,0.265,0.858,2.52,8.97],[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],16,{\"type\":\"ln\",\"k\":0,\"lambda\":1,\"lo\":0,\"hi\":100}]"
+  }
+ ],
+ "opt": {
+  "rgoals": [
+   {
+    "type": "none",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "w1": 1,
+    "w2": 1,
+    "imp": 3
+   }
+  ],
+  "fgoals": [
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": null,
+    "hi": null,
+    "target": null,
+    "imp": 3
+   }
+  ],
+  "solutions": null,
+  "sel": 0,
+  "ovl": [
+   {
+    "on": false,
+    "lo": null,
+    "hi": null
+   }
+  ],
+  "conf": [
+   {
+    "mean": null,
+    "n": 3
+   }
+  ]
+ },
+ "gr": {
+  "x": 0,
+  "y": 1,
+  "z": 2,
+  "hold": [
+   0,
+   0,
+   0
+  ],
+  "view": {
+   "az": -0.65,
+   "el": 0.5
+  },
+  "flags": [],
+  "pointX": [
+   0,
+   0,
+   0
+  ]
+ },
+ "created": "2026-12-11T03:35:49.575Z"
+}
