@@ -1,0 +1,346 @@
+{
+ "v": 1,
+ "title": "Ester yield: 2² factorial",
+ "story": "",
+ "exampleId": null,
+ "designText": "",
+ "spec": {
+  "type": "factorial",
+  "k": 2,
+  "factors": [
+   {
+    "name": "Reflux time",
+    "units": "min",
+    "low": 30,
+    "high": 90
+   },
+   {
+    "name": "Acid-to-alcohol ratio",
+    "units": "mol/min",
+    "low": 1,
+    "high": 3
+   }
+  ],
+  "replicates": 3,
+  "centerPoints": 0,
+  "alphaType": "rotatable",
+  "alphaCustom": 1.5,
+  "rangeMode": "factorial",
+  "blocks": 1,
+  "cpBlock1": 4,
+  "cpBlock2": 2,
+  "randomize": true,
+  "seed": 0
+ },
+ "runs": [
+  {
+   "std": 1,
+   "run": 11,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "std": 2,
+   "run": 7,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1
+   ],
+   "actual": [
+    90,
+    1
+   ]
+  },
+  {
+   "std": 3,
+   "run": 3,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1
+   ],
+   "actual": [
+    30,
+    3
+   ]
+  },
+  {
+   "std": 4,
+   "run": 6,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1
+   ],
+   "actual": [
+    90,
+    3
+   ]
+  },
+  {
+   "std": 5,
+   "run": 1,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "std": 6,
+   "run": 10,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1
+   ],
+   "actual": [
+    90,
+    1
+   ]
+  },
+  {
+   "std": 7,
+   "run": 4,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1
+   ],
+   "actual": [
+    30,
+    3
+   ]
+  },
+  {
+   "std": 8,
+   "run": 12,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1
+   ],
+   "actual": [
+    90,
+    3
+   ]
+  },
+  {
+   "std": 9,
+   "run": 9,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    -1
+   ],
+   "actual": [
+    30,
+    1
+   ]
+  },
+  {
+   "std": 10,
+   "run": 5,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    -1
+   ],
+   "actual": [
+    90,
+    1
+   ]
+  },
+  {
+   "std": 11,
+   "run": 2,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    -1,
+    1
+   ],
+   "actual": [
+    30,
+    3
+   ]
+  },
+  {
+   "std": 12,
+   "run": 8,
+   "block": 1,
+   "type": "Factorial",
+   "coded": [
+    1,
+    1
+   ],
+   "actual": [
+    90,
+    3
+   ]
+  }
+ ],
+ "alpha": null,
+ "coding": [
+  {
+   "mid": 60,
+   "half": 30
+  },
+  {
+   "mid": 2,
+   "half": 1
+  }
+ ],
+ "responses": [
+  {
+   "name": "Ester yield",
+   "units": "%",
+   "values": [
+    47.7,
+    55.6,
+    61,
+    80.1,
+    46.1,
+    53.5,
+    57.6,
+    81.3,
+    46.4,
+    53.4,
+    59.4,
+    81.8
+   ]
+  }
+ ],
+ "ignore": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "an": [
+  {
+   "transform": {
+    "type": "none",
+    "k": 0,
+    "lambda": 1,
+    "lo": 0,
+    "hi": 100
+   },
+   "keys": [
+    "10",
+    "01",
+    "11"
+   ],
+   "curvature": true,
+   "hierarchy": true,
+   "alphaOut": 0.1,
+   "errMode": "auto",
+   "auto": true,
+   "sig": null,
+   "log": [],
+   "dataSig": "[[47.7,55.6,61,80.1,46.1,53.5,57.6,81.3,46.4,53.4,59.4,81.8],[false,false,false,false,false,false,false,false,false,false,false,false],12,{\"type\":\"none\",\"k\":0,\"lambda\":1,\"lo\":0,\"hi\":100}]"
+  }
+ ],
+ "opt": {
+  "rgoals": [
+   {
+    "type": "max",
+    "lo": 46.1,
+    "hi": 81.8,
+    "target": 63.95,
+    "w1": 1,
+    "w2": 1,
+    "imp": 3
+   }
+  ],
+  "fgoals": [
+   {
+    "type": "range",
+    "lo": 30,
+    "hi": 90,
+    "target": 60,
+    "imp": 3
+   },
+   {
+    "type": "range",
+    "lo": 1,
+    "hi": 3,
+    "target": 2,
+    "imp": 3
+   }
+  ],
+  "solutions": null,
+  "sel": 0,
+  "ovl": [
+   {
+    "on": true,
+    "lo": 46.1,
+    "hi": null
+   }
+  ],
+  "conf": [
+   {
+    "mean": null,
+    "n": 3
+   }
+  ],
+  "inited": true
+ },
+ "gr": {
+  "x": 0,
+  "y": 1,
+  "z": 1,
+  "hold": [
+   0,
+   0
+  ],
+  "view": {
+   "az": -0.65,
+   "el": 0.5
+  },
+  "flags": [
+   {
+    "ovl": true,
+    "j": 0,
+    "l": 1,
+    "u": 57.912521084872154,
+    "v": 1.5720598310700262
+   }
+  ],
+  "pointX": [
+   0,
+   0
+  ]
+ },
+ "created": "2026-12-10T23:46:41.996Z"
+}
